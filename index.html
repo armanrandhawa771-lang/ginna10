@@ -1,0 +1,337 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8" />\
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>\
+<title>For Ginna Sandhu \uc0\u10084 \u65039 </title>\
+\
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">\
+\
+<style>\
+*\{\
+margin:0;\
+padding:0;\
+box-sizing:border-box;\
+font-family:'Poppins',sans-serif;\
+\}\
+\
+body\{\
+overflow:hidden;\
+background:linear-gradient(135deg,#0f172a,#1e293b,#111827);\
+color:white;\
+height:100vh;\
+\}\
+\
+.page\{\
+position:absolute;\
+width:100%;\
+height:100vh;\
+display:flex;\
+justify-content:center;\
+align-items:center;\
+flex-direction:column;\
+padding:20px;\
+text-align:center;\
+transition:1s;\
+opacity:0;\
+pointer-events:none;\
+transform:scale(1.1);\
+\}\
+\
+.page.active\{\
+opacity:1;\
+pointer-events:auto;\
+transform:scale(1);\
+\}\
+\
+.glow\{\
+position:absolute;\
+width:500px;\
+height:500px;\
+background:radial-gradient(circle,rgba(255,255,255,0.15),transparent);\
+filter:blur(50px);\
+animation:float 6s infinite alternate;\
+\}\
+\
+@keyframes float\{\
+0%\{transform:translateY(-20px);\}\
+100%\{transform:translateY(20px);\}\
+\}\
+\
+h1\{\
+font-size:3rem;\
+margin-bottom:20px;\
+text-shadow:0 0 20px rgba(255,255,255,0.6);\
+\}\
+\
+p\{\
+font-size:1.2rem;\
+max-width:700px;\
+line-height:1.8;\
+margin-bottom:30px;\
+\}\
+\
+.animals\{\
+font-size:7rem;\
+margin-bottom:30px;\
+animation:bounce 2s infinite;\
+\}\
+\
+@keyframes bounce\{\
+0%,100%\{transform:translateY(0);\}\
+50%\{transform:translateY(-20px);\}\
+\}\
+\
+.btns\{\
+display:flex;\
+gap:20px;\
+flex-wrap:wrap;\
+justify-content:center;\
+\}\
+\
+button\{\
+padding:15px 35px;\
+border:none;\
+border-radius:50px;\
+font-size:1.1rem;\
+font-weight:600;\
+cursor:pointer;\
+transition:0.4s;\
+background:white;\
+color:black;\
+box-shadow:0 0 25px rgba(255,255,255,0.4);\
+\}\
+\
+button:hover\{\
+transform:scale(1.1);\
+background:#facc15;\
+\}\
+\
+.heart\{\
+position:absolute;\
+color:rgba(255,255,255,0.3);\
+animation:heartFloat linear infinite;\
+\}\
+\
+@keyframes heartFloat\{\
+from\{\
+transform:translateY(100vh) rotate(0deg);\
+\}\
+to\{\
+transform:translateY(-10vh) rotate(360deg);\
+\}\
+\}\
+\
+.final-boy\{\
+font-size:8rem;\
+animation:wave 2s infinite;\
+\}\
+\
+@keyframes wave\{\
+0%\{transform:rotate(0deg);\}\
+25%\{transform:rotate(5deg);\}\
+50%\{transform:rotate(0deg);\}\
+75%\{transform:rotate(-5deg);\}\
+100%\{transform:rotate(0deg);\}\
+\}\
+\
+.final-message\{\
+font-size:2rem;\
+font-weight:700;\
+margin-top:20px;\
+color:#facc15;\
+text-shadow:0 0 20px #facc15;\
+animation:pulse 2s infinite;\
+\}\
+\
+@keyframes pulse\{\
+0%\{transform:scale(1);\}\
+50%\{transform:scale(1.08);\}\
+100%\{transform:scale(1);\}\
+\}\
+\
+.small\{\
+font-size:1rem;\
+margin-top:20px;\
+opacity:0.8;\
+\}\
+\
+.fade\{\
+animation:fadeIn 1s ease;\
+\}\
+\
+@keyframes fadeIn\{\
+from\{\
+opacity:0;\
+transform:translateY(30px);\
+\}\
+to\{\
+opacity:1;\
+transform:translateY(0);\
+\}\
+\}\
+\
+.bg-stars\{\
+position:absolute;\
+width:100%;\
+height:100%;\
+overflow:hidden;\
+z-index:-1;\
+\}\
+\
+.star\{\
+position:absolute;\
+width:2px;\
+height:2px;\
+background:white;\
+border-radius:50%;\
+animation:twinkle 3s infinite;\
+\}\
+\
+@keyframes twinkle\{\
+0%,100%\{opacity:0.2;\}\
+50%\{opacity:1;\}\
+\}\
+\
+</style>\
+</head>\
+\
+<body>\
+\
+<div class="bg-stars" id="stars"></div>\
+\
+<!-- PAGE 1 -->\
+<section class="page active" id="page1">\
+<div class="glow"></div>\
+\
+<div class="animals">\uc0\u55357 \u56379 \u8205 \u10052 \u65039  \u55357 \u56380 </div>\
+\
+<h1 class="fade">Hey Ginna Sandhu \uc0\u55357 \u56468 </h1>\
+\
+<p class="fade">\
+Your mood is off today?\
+Even the Polar Bear and Panda noticed it...\
+Maybe we can make your smile come back little by little \uc0\u10024 \
+</p>\
+\
+<div class="btns">\
+<button onclick="nextPage(2)">Yes \uc0\u55357 \u56852 </button>\
+<button onclick="nextPage(2)">No \uc0\u55357 \u56898 </button>\
+</div>\
+</section>\
+\
+<!-- PAGE 2 -->\
+<section class="page" id="page2">\
+<div class="glow"></div>\
+\
+<div class="animals">\uc0\u55357 \u56369 \u55356 \u57200 </div>\
+\
+<h1>Small Cute Cat Has A Question</h1>\
+\
+<p>\
+Do you want to eat something sweet today?\
+Maybe desserts, snacks, or something comforting? \uc0\u55357 \u56469 \
+</p>\
+\
+<div class="btns">\
+<button onclick="nextPage(3)">Yes Please \uc0\u55356 \u57171 </button>\
+</div>\
+</section>\
+\
+<!-- PAGE 3 -->\
+<section class="page" id="page3">\
+<div class="glow"></div>\
+\
+<div class="animals">\uc0\u55357 \u56341 \u9749 </div>\
+\
+<h1>Golden Retriever Cafe Time \uc0\u10024 </h1>\
+\
+<p>\
+The Golden Retriever wants to know what would make you feel better today \uc0\u55357 \u56475 \
+</p>\
+\
+<div class="btns">\
+<button onclick="nextPage(4)">\uc0\u55356 \u57205  Matcha Tea</button>\
+<button onclick="nextPage(4)">\uc0\u55358 \u56779  Iced Latte Hazelnut</button>\
+</div>\
+</section>\
+\
+<!-- PAGE 4 -->\
+<section class="page" id="page4">\
+<div class="glow"></div>\
+\
+<div class="final-boy">\uc0\u55358 \u56785 \u55356 \u57339 \u8205 \u55358 \u56753 \u55358 \u57007 \u10084 \u65039 </div>\
+\
+<h1>One Last Thing...</h1>\
+\
+<p>\
+A sweet little Sardar boy has been waiting quietly...\
+hoping to hear your voice today \uc0\u9742 \u65039 \
+</p>\
+\
+<div class="final-message">\
+CALL ME, I AM WAITING \uc0\u10084 \u65039 \
+</div>\
+\
+<p class="small">\
+No matter how your day goes...  \
+someone truly cares about you \uc0\u10024 \
+</p>\
+\
+<div class="btns" style="margin-top:30px;">\
+<button onclick="alert('\uc0\u55357 \u56542  Waiting for your call, Ginna \u10084 \u65039 ')">\
+Call Now \uc0\u9742 \u65039 \
+</button>\
+</div>\
+\
+</section>\
+\
+<script>\
+\
+function nextPage(pageNumber)\{\
+\
+document.querySelectorAll('.page').forEach(page=>\{\
+page.classList.remove('active');\
+\});\
+\
+document.getElementById('page'+pageNumber).classList.add('active');\
+\
+\}\
+\
+for(let i=0;i<50;i++)\{\
+\
+let heart=document.createElement('div');\
+heart.classList.add('heart');\
+\
+heart.innerHTML='\uc0\u10084 \u65039 ';\
+\
+heart.style.left=Math.random()*100+'vw';\
+heart.style.fontSize=(Math.random()*20+10)+'px';\
+heart.style.animationDuration=(Math.random()*5+5)+'s';\
+\
+document.body.appendChild(heart);\
+\}\
+\
+for(let i=0;i<100;i++)\{\
+\
+let star=document.createElement('div');\
+star.classList.add('star');\
+\
+star.style.left=Math.random()*100+'vw';\
+star.style.top=Math.random()*100+'vh';\
+star.style.animationDuration=(Math.random()*3+2)+'s';\
+\
+document.getElementById('stars').appendChild(star);\
+\}\
+\
+</script>\
+\
+</body>\
+</html>}
